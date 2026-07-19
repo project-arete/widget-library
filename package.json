@@ -1,0 +1,15 @@
+{
+  "name": "arete-widget-library",
+  "version": "1.0.0",
+  "description": "The online widget library for Arete Widget — validated against the cp.padi.io CP registry, published as a static catalog via GitHub Pages.",
+  "author": "Anto <anto@padi.io>",
+  "license": "(MIT OR Apache-2.0)",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.js"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  }
+}
