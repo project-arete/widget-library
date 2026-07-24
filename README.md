@@ -59,4 +59,9 @@ Primitives: `lamp`, `toggle`, `value`, `label`, `field`.
 | Virtual Bulb / Virtual Switch | `padi.light` | consumer / provider |
 | Trust Provider / Trust Consumer | `padi.trust.basic` | provider / consumer |
 | OADR Controller / OADR Simple Device | `skycentrics.oadr3.event.simple` | provider / consumer |
-| Lease Landlord / Lease Tenant | `padi.lease.basic` | provider / consumer |
+| Lease Landlord / Lease Tenant | `padi.lease.basic` | provider / consumer (tenant is also provider of `padi.lease.info`) |
+| Lease Info Holder / Lease Info Display | `padi.lease.info` | provider / consumer |
+| Occupancy Sensor / Occupancy Display | `padi.occupancy.basic` | provider / consumer |
+| Ping Sender / Ping Responder | `padi.ping` | provider / consumer |
+| Propagate Sender / Propagate Receiver | `padi.test.propagate` | provider / consumer |
+| Value Source / Value Display | `padi.value` | provider / consumer |
